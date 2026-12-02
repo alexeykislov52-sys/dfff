@@ -34,10 +34,10 @@
       "README.md"
     ],
     "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
+  "target": [
+    {
+      "target": "nsis",
+      "arch": ["x64"]
         
           ]
         }
